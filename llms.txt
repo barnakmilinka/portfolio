@@ -2,13 +2,13 @@
 
 > Izrada sajtova za male biznise. Radi Milinka, samostalno, iz Stare Pazove (Vojvodina, Srbija). Sajtovi su statični, brzi i prilagođeni telefonu, sa jasnom ponudom, cenama i kontaktom na jedan klik (poziv, WhatsApp). Rad ide na daljinu, za klijente iz cele Srbije. Dogovor je besplatan, odgovor u roku od 24 časa.
 
-Sajt: https://milinkadigi.com/
+Sajt: [milinkadigi.com](https://milinkadigi.com/)
 
 ## Kontakt
 - Ime: Milinka
 - WhatsApp i telefon: +381 66 363087
 - Mejl: barnakmilinka@gmail.com
-- Instagram: https://www.instagram.com/milinkadigi/
+- Instagram: [milinkadigi](https://www.instagram.com/milinkadigi/)
 - Sedište: Stara Pazova, Srbija
 - Područje rada: Stara Pazova, Novi Sad i okolina uživo; cela Srbija na daljinu
 - Jezici: srpski, engleski
@@ -25,8 +25,8 @@ Sajt: https://milinkadigi.com/
 Mali i lokalni biznisi: kozmetički i frizerski saloni, ordinacije i terapeuti, majstori i terenske usluge, restorani i kafići, smeštaj i apartmani, prodavnice, lični brendovi.
 
 ## Radovi
-- Smart Tech, Stara Pazova – https://smarttech.rs/ – prodavnica tehnike (norveški radijatori Dimplex, TV i audio oprema, video nadzor). Rezultat: mušterija iz Čortanovaca došla u radnju jer joj je AI pretraga na upit „norveški radijator u blizini“ prvo ponudila Smart Tech.
-- Salon Maxima, Stara Pazova – https://salonmaxima.netlify.app/ – kozmetički salon. Klijent. 47 usluga u devet grupa, posebne strane za najtraženije tretmane, zakazivanje preko WhatsApp-a.
+- [Smart Tech, Stara Pazova](https://smarttech.rs/): prodavnica tehnike (norveški radijatori Dimplex, TV i audio oprema, video nadzor). Rezultat: mušterija iz Čortanovaca došla u radnju jer joj je AI pretraga na upit „norveški radijator u blizini“ prvo ponudila Smart Tech.
+- [Salon Maxima, Stara Pazova](https://salonmaxima.netlify.app/): kozmetički salon. Klijent. 47 usluga u devet grupa, posebne strane za najtraženije tretmane, zakazivanje preko WhatsApp-a.
 - Demo radovi (vežbe, nisu isporučeni klijentima): S-Gym (ženska teretana), Texas (restoran), Brvnara Dragolj (smeštaj).
 
 ## Kako izgleda saradnja
