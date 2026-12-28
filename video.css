@@ -63,6 +63,7 @@
 .film{background:var(--plava);padding-block:clamp(64px,7vw,104px);overflow:hidden}
 .vrh-filma{display:flex;align-items:center;justify-content:space-between;gap:20px}
 .film h2,.film b{color:#fff}
+.uz-radove{margin-top:14px;color:#fff;padding-right:max(var(--ivica),calc(min(100vw,1248px) - 760px))}
 .listaj{display:flex;gap:10px}
 .listaj button{height:48px;background:#fff;color:var(--plava-tamna)}
 .listaj button:disabled{background:rgba(255,255,255,.28);color:#fff;cursor:default}
